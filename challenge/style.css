@@ -1,0 +1,10 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background: rgb(17, 11, 17);
+    background-image: url(https://i.pinimg.com/736x/e1/eb/7d/e1eb7d2365943bc4734edf67066724de.jpg);
+    background-repeat: no-repeat;
+}
